@@ -7,56 +7,105 @@
   <title>Melancholy Mother | Njeri of the Woods</title>
 
   <style>t
-    body {
-      background-color: #f5f1e8;
-      color: #263b2d;
-      font-family: Georgia, serif;
-      line-height: 1.8;
-      margin: 0;
-      padding: 40px 20px;
-    }
+   
+:root {
+  --ivory: #f5f1e8;
+  --forest: #263b2d;
+  --muted: #6b7569;
+  --line: #d8d2c5;
+}
 
-    main {
-      max-width: 720px;
-      margin: 0 auto;
-    }
+* {
+  box-sizing: border-box;
+}
 
-    h1 {
-      font-size: 2rem;
-      letter-spacing: 1px;
-      text-align: center;
-      margin-bottom: 10px;
-    }
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--forest);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.85;
+}
 
-    .details {
-      text-align: center;
-      font-style: italic;
-      margin-bottom: 40px;
-      color: #667568;
-    }
+header {
+  padding: 22px 7%;
+  border-bottom: 1px solid var(--line);
+}
 
-    .story p {
-      margin-bottom: 22px;
-    }
+header a,
+.back-link {
+  color: var(--forest);
+  text-decoration: none;
+}
 
-    .signature {
-      margin-top: 35px;
-      font-weight: bold;
-    }
+header a {
+  font-size: 17px;
+  letter-spacing: 0.03em;
+}
 
-    a {
-      color: #526b50;
-      text-decoration: none;
-    }
+header a:hover,
+.back-link:hover {
+  text-decoration: underline;
+}
 
-    a:hover {
-      text-decoration: underline;
-    }
+main {
+  width: min(100% - 40px, 720px);
+  margin: 0 auto;
+  padding: 65px 0 80px;
+}
 
-    .back {
-      margin-top: 50px;
-      display: block;
-    }
+.story-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: clamp(2.5rem, 8vw, 4rem);
+  font-weight: normal;
+  line-height: 1.15;
+}
+
+.subtitle,
+.byline,
+.details {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+.details {
+  margin-top: 14px;
+}
+
+.story p {
+  margin: 0 0 1.35em;
+}
+
+.signature {
+  margin-top: 25px;
+  font-weight: normal;
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 25px 20px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 18px 20px;
+  }
+
+  main {
+    padding-top: 42px;
+  }
+}
+ 
   </style>
 </head>
 
